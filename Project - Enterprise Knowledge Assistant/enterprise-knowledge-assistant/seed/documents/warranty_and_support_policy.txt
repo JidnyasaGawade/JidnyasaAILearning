@@ -1,0 +1,41 @@
+ACME CORP — CUSTOMER SUCCESS
+Warranty and Support Policy (CS-POL-002)
+Version 1.8, effective 1 January 2026. Owner: Customer Success.
+
+1. HARDWARE WARRANTY
+1.1 The SenseHub X2 gateway is covered by a 24-month limited hardware warranty
+    starting on the shipment date.
+1.2 Wireless sensors and accessories (mounting kits, power supplies, antennas)
+    are covered for 12 months from the shipment date.
+1.3 Acme CareExtend adds a further 24 months of warranty to a SenseHub X2. It
+    must be purchased within 90 days of the shipment date.
+1.4 The warranty does not cover physical damage, water ingress beyond the
+    device's IP54 rating, or failures caused by unauthorised firmware.
+
+2. RETURNS (RMA)
+2.1 Faulty devices are returned under a Return Merchandise Authorization (RMA).
+    Open an RMA through the Acme support portal with the device serial number.
+2.2 The customer must ship the device within 30 days of the RMA being issued,
+    otherwise the RMA expires.
+2.3 Premium support customers receive an advance replacement, shipped on the
+    next business day, before the faulty unit is returned.
+
+3. SUPPORT TIERS
+
+Standard Support (included with every purchase)
+  Hours: Monday to Friday, 08:00-18:00 in the customer's local time zone.
+  First response target: 8 business hours, for all priorities.
+  Channels: email and support portal.
+
+Premium Support (annual subscription)
+  Hours: 24x7.
+  First response targets: P1 within 1 hour, P2 within 4 hours,
+  P3 within 1 business day.
+  Channels: phone, email and support portal.
+  Customers with more than 100 devices are assigned a named Technical Account
+  Manager (TAM).
+
+4. PRIORITY DEFINITIONS
+  P1: production down — the customer's monitoring is not working at all.
+  P2: degraded — partial loss of function or data delay.
+  P3: question, how-to, or cosmetic issue.

@@ -1,0 +1,27 @@
+# Secrets
+.env
+*.pem
+.secrets.baseline.local
+
+# Data (documents, vector store, Postgres volume mounts)
+data/
+chroma_db/
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

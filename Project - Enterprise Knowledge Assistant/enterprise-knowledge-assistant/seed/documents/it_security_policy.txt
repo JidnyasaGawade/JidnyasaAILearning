@@ -1,0 +1,52 @@
+ACME CORP — INFORMATION SECURITY
+IT Security Policy (SEC-POL-001)
+Version 5.0, effective 1 February 2026. Owner: Security team.
+
+1. SCOPE
+This policy applies to every employee, contractor and intern who uses an Acme
+device, account or system, whether in an office, at home or while travelling.
+
+2. PASSWORDS AND AUTHENTICATION
+2.1 Passwords must be at least 14 characters long. Passphrases are encouraged.
+2.2 The company password manager (1Password) is mandatory for storing work
+    credentials. Do not store passwords in browsers, spreadsheets or notes apps.
+2.3 Acme does not force periodic password rotation. You must change a password
+    immediately if you suspect it has been exposed or phished.
+2.4 Multi-factor authentication (MFA) is required on every company system.
+2.5 Hardware security keys are required for administrators and for anyone with
+    production access. Two keys are issued; keep the spare in a separate place.
+
+3. DEVICES
+3.1 All laptops must have full disk encryption enabled. IT enforces this
+    through device management; do not disable it.
+3.2 Operating system updates must be installed within 14 days of release.
+    Critical security patches must be installed within 72 hours.
+3.3 Screens must lock automatically after 5 minutes of inactivity.
+3.4 USB mass storage is blocked by default. Exceptions require an IT ticket
+    with Security approval and are time-limited to 30 days.
+3.5 Software may only be installed from the Acme Software Center. Any other
+    software needs approval through an IT ticket.
+
+4. REPORTING
+4.1 Report suspected security incidents or phishing emails to
+    security@acme.example or the #sec-help Slack channel within 1 hour of
+    discovery. Do not investigate on your own and do not forward the email.
+4.2 A lost or stolen laptop or phone must be reported within 1 hour of
+    discovery, using the same channels. IT will remotely lock and wipe it.
+4.3 Reporting in good faith never leads to disciplinary action, even if the
+    incident was caused by your own mistake.
+
+5. ACCESS MANAGEMENT
+5.1 Managers review their team's system access every quarter.
+5.2 Access is removed within 24 hours of an employee's last working day.
+5.3 Shared accounts are not permitted, except documented break-glass accounts.
+
+6. AI TOOLS
+6.1 Never paste Confidential or Restricted data (see LEG-POL-007, Data
+    Retention and Classification) into public AI tools.
+6.2 The internal Acme Knowledge Assistant is approved for Internal and
+    Confidential data.
+
+7. ENFORCEMENT
+Violations may lead to removal of access and disciplinary action up to and
+including termination.

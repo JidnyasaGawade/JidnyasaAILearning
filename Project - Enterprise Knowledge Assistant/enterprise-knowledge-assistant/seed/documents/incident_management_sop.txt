@@ -1,0 +1,51 @@
+ACME CORP — ENGINEERING
+Incident Management Standard Operating Procedure (ENG-SOP-005)
+Version 2.3, effective 15 March 2026. Owner: Site Reliability Engineering.
+
+1. PURPOSE
+Defines how Acme detects, responds to, communicates and learns from production
+incidents affecting the Acme Cloud platform and SenseHub fleet services.
+
+2. SEVERITY LEVELS
+
+SEV1 — Critical
+  Definition: complete outage of a customer-facing service, confirmed customer
+  data loss, or an active security breach.
+  Response: the on-call engineer must acknowledge the page within 5 minutes.
+  An Incident Commander is assigned immediately. The public status page is
+  updated within 15 minutes of declaration and then every 30 minutes until
+  resolution. The VP of Engineering and the CTO are notified immediately.
+
+SEV2 — Major
+  Definition: a major feature is degraded for many customers, or a single
+  enterprise customer is fully down.
+  Response: acknowledge within 15 minutes. Status page updated within
+  30 minutes of declaration, then hourly.
+
+SEV3 — Minor
+  Definition: a minor issue with a workaround, or an internal-only impact.
+  Response: handled during business hours. A Jira ticket must be opened
+  within 1 business day.
+
+3. ROLES
+  Incident Commander (IC): owns decisions and coordination. Does not debug.
+  Communications Lead: owns the status page and customer/internal updates.
+  Scribe: keeps the timeline in the incident channel.
+  Subject-matter responders: investigate and fix.
+
+4. ESCALATION
+If the primary on-call does not acknowledge within the required time,
+PagerDuty escalates automatically to the secondary on-call after 5 minutes,
+and then to the engineering manager after a further 5 minutes.
+
+5. DECLARING AN INCIDENT
+Anyone can declare an incident by typing /incident in Slack. When in doubt,
+declare — it is cheaper to downgrade a SEV2 than to discover a silent SEV1.
+
+6. POSTMORTEMS
+6.1 Postmortems are blameless. They focus on systems and processes, not people.
+6.2 A postmortem is required for every SEV1 and SEV2 incident.
+6.3 The draft postmortem is due within 5 business days of resolution.
+6.4 Action items are tracked in Jira, each with a named owner and due date.
+6.5 Postmortems are reviewed at the weekly Reliability Review, held on
+    Wednesdays.

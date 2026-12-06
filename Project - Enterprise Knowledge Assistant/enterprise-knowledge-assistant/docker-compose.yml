@@ -1,0 +1,74 @@
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: enterprise-knowledge-assistant:local
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000
+    env_file: .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/app/app
+      - ./eval:/app/eval
+      - ./seed:/app/seed
+      - ./scripts:/app/scripts
+      - chroma_data:/app/data/chroma
+      # Reranker / HF embedding models download here once (~1.2 GB) and
+      # survive container rebuilds.
+      - hf_cache:/app/.cache/huggingface
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  ui:
+    # Same image as the api, different entrypoint (one image, two apps).
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: enterprise-knowledge-assistant:local
+    command: streamlit run ui/streamlit_app.py --server.address=0.0.0.0 --server.port=8501 --browser.gatherUsageStats=false
+    env_file: .env
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./ui:/app/ui
+    depends_on:
+      api:
+        condition: service_healthy
+
+  # Optional local LLM — only started with:  docker compose --profile ollama up -d
+  # Then pull a model once:  docker compose exec ollama ollama pull qwen2.5:3b
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ollama"]
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+
+volumes:
+  pgdata:
+  chroma_data:
+  hf_cache:
+  ollama_data:

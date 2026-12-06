@@ -1,0 +1,14 @@
+.git
+.env
+data/
+chroma_db/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+tests/
+.github/
+README.md

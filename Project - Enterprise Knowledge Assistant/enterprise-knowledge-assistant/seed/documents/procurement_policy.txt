@@ -1,0 +1,30 @@
+ACME CORP — FINANCE
+Procurement Policy (FIN-POL-020)
+Version 2.0, effective 1 April 2026. Owner: Procurement.
+
+1. PURPOSE
+Ensures Acme buys goods and services at fair value, from vendors that meet our
+security and compliance standards.
+
+2. PURCHASE THRESHOLDS (total contract value)
+  Under $5,000:          one quote; manager approval.
+  $5,000 to $25,000:     two quotes; department director approval.
+  Over $25,000:          three competitive quotes and a Procurement review.
+  Over $100,000:         all of the above, plus CFO approval and contract
+                         review by Legal.
+
+3. VENDOR SECURITY REVIEW (VSR)
+3.1 Any vendor that will store or process customer data, or Acme Confidential
+    data, must pass a Vendor Security Review (VSR) by the Security team
+    before the contract is signed.
+3.2 A VSR typically takes 10 business days. Plan for it.
+3.3 VSRs must be renewed every 2 years for as long as the vendor is in use.
+
+4. PURCHASE ORDERS
+4.1 A purchase order (PO) must be raised before the vendor issues an invoice.
+    No PO, no payment.
+4.2 Standard payment terms are net 45 days.
+
+5. SOFTWARE AND SAAS
+All software and SaaS purchases go through Procurement — including free trials
+and free tiers — if the tool will store any company data.
